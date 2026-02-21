@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ai-interview/static/css/main.ffbf2ac1.css",
+    "main.js": "/ai-interview/static/js/main.20ada19c.js",
+    "static/js/453.518e689f.chunk.js": "/ai-interview/static/js/453.518e689f.chunk.js",
+    "index.html": "/ai-interview/index.html",
+    "main.ffbf2ac1.css.map": "/ai-interview/static/css/main.ffbf2ac1.css.map",
+    "main.20ada19c.js.map": "/ai-interview/static/js/main.20ada19c.js.map",
+    "453.518e689f.chunk.js.map": "/ai-interview/static/js/453.518e689f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ffbf2ac1.css",
+    "static/js/main.20ada19c.js"
+  ]
+}
